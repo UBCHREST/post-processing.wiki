@@ -22,4 +22,10 @@ monitors:
       
       <img src="https://user-images.githubusercontent.com/75279702/195192591-41a1b184-51e7-4e55-9583-aa250630240b.jpg" width=30% height=50%>
 
+2. Generate the RMS
+  The exported files can be plotted or converted to an RMS using the regressionRate.py script. The `timePlot` argument can be used to generate a time history of plots.  Only pass in files that should contribute to the RMS.
+    ```bash
+    cd regression_rate
+    python regressionRate.py --file=/path/to/visit_ex_db.*.curve --density=900 --timePlot=False
+    ```
 
