@@ -13,3 +13,5 @@ monitors:
       - Make sure to project to 2D
    4. Add a scalar expression for x.  This allows that the cell center can be exported as well
       - `zone_centers(domain)[0]`
+      <img src="https://user-images.githubusercontent.com/75279702/195192032-042b12a8-1298-48f1-aed8-f77e8f994a5c.jpg" width=50% height=50%>
+
