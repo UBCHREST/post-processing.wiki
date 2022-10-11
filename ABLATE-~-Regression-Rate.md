@@ -14,4 +14,12 @@ monitors:
    4. Add a scalar expression for x.  This allows that the cell center can be exported as well
       - `zone_centers(domain)[0]`
       <img src="https://user-images.githubusercontent.com/75279702/195192032-042b12a8-1298-48f1-aed8-f77e8f994a5c.jpg" width=50% height=50%>
+   5. Export Data base as curve2D file
+      - Select `Export all time states`
+      - Change the format to `.%04d`
+      - Add `x` as an extra output variable
+   6. Select export and choose default options
+      
+      <img src="https://user-images.githubusercontent.com/75279702/195192591-41a1b184-51e7-4e55-9583-aa250630240b.jpg" width=30% height=50%>
+
 
