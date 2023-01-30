@@ -14,17 +14,16 @@ time: (snap shot time)
 
 data: (array of datas)
   # each data item hold a grid and associated fields
-  dataName: 
-    grid:
-      start: 0.0, 0.0, 0.0
-      end: 1.0, 1.0, 1.0
-      discretization: dx, dy, dz
+  grid:
+    start: 0.0, 0.0, 0.0
+    end: 1.0, 1.0, 1.0
+    discretization: dx, dy, dz
 
-    fields:
-      # example fields are stored as structured cell data
-      temperature
-      sootVolumeFraction
-      velocity
-      heatflux_*
-      density
+  fields:
+    # example fields are stored as structured cell data
+    temperature
+    sootVolumeFraction
+    velocity
+    heatflux_*
+    density
 ```
