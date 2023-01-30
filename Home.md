@@ -14,7 +14,8 @@ time: (snap shot time)
 
 data: (array of datas)
   # each data item hold a grid and associated fields
-  - grid:
+  dataName: 
+    grid:
       start: 0.0, 0.0, 0.0
       end: 1.0, 1.0, 1.0
       discretization: dx, dy, dz
