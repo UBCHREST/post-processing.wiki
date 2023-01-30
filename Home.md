@@ -3,16 +3,15 @@ Welcome to the experimental-post-processing wiki!  This Wiki describe the genera
 Much of the post-processing code uses a unified "chrest" file format.  This file is an hdf5 file with the following structure:
 
 ```yaml
-metadata:
+data:
+  # attributes for metadata
   fuel: 
   oxidizer:
   caseLabel: (experimental 20G case)
   date:
   contact: 
+  time: (snap shot time)
 
-time: (snap shot time)
-
-data: (array of datas)
   # each data item hold a grid and associated fields
   grid:
     start: 0.0, 0.0, 0.0
