@@ -26,3 +26,11 @@ data:
     heatflux_*
     density
 ```
+
+The following are agreed upon names for variables:
+  * temperature
+  * fv
+  * vel
+  * qrad, qcond
+  * r
+  * rdot
