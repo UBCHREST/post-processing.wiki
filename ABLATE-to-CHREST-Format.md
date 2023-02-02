@@ -30,6 +30,9 @@ This guide will explain how to convert the ABLATE output files to the CHREST for
 
 4. Generate the CHREST files from the ABLATE hdf5 files.  You must specify the file(s) and fields.
    ```bash
-    python /projects/academic/chrest/mtmcgurn/post-processing/chrest/ablateData.py --file "6G-280x40-pmma-rad-12844839/domain/domain*.hdf5" --field aux_temperature:temperature aux_velocity:vel
+    # From within the result directory like 6G-280x40-pmma-rad-12844839
+
+    # the domain file
+    python /projects/academic/chrest/mtmcgurn/post-processing/chrest/ablateData.py --file "domain/domain*.hdf5" --field aux_temperature:temperature aux_velocity:vel
 
    ```
