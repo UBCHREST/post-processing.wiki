@@ -28,9 +28,9 @@ data:
 ```
 
 The following are agreed upon names for variables:
-  * temperature
+  * temperature [K]
   * fv
-  * vel
-  * qrad, qcond
-  * r
-  * rdot
+  * vel [m/s]
+  * qrad, qcond [W/m2]
+  * r [m/s]
+  * rdot [m/s2]
