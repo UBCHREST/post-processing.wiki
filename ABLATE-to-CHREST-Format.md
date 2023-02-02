@@ -32,7 +32,11 @@ This guide will explain how to convert the ABLATE output files to the CHREST for
    ```bash
     # From within the result directory like 6G-280x40-pmma-rad-12844839
 
-    # the domain file
+    # the domain files
     python /projects/academic/chrest/mtmcgurn/post-processing/chrest/ablateData.py --file "domain/domain*.hdf5" --field aux_temperature:temperature aux_velocity:vel
+
+    # the flowField_mixtureFraction files
+    python /projects/academic/chrest/mtmcgurn/post-processing/chrest/ablateData.py --file "flowField_mixtureFraction/flowField_mixtureFraction*.hdf5" --field monitor_zMix:zMix 
+
 
    ```
