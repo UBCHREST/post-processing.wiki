@@ -34,3 +34,4 @@ The following are agreed upon names for variables:
   * qrad, qcond [W/m2]
   * r [m/s]
   * rdot [m/s2]
+  * zMix
