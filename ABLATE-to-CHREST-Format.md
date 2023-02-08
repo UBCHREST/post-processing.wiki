@@ -38,6 +38,6 @@ This guide will explain how to convert the ABLATE output files to the CHREST for
     # the flowField_mixtureFraction files
     python /projects/academic/chrest/mtmcgurn/post-processing/chrest/ablateData.py --file "flowField_mixtureFraction/flowField_mixtureFraction*.hdf5" --field monitor_zMix:zMix 
 
-    # surface info for slab boundary_monitor (1D ablate to 2D Chrest)
-    python /projects/academic/chrest/mtmcgurn/post-processing/chrest/ablateData.py --file="slab boundary_monitor/slab boundary_monitor*.hdf5" --field "slab boundary_monitor_conduction:qcond" "slab boundary_monitor_radiation:qrad" "slab boundary_monitor_regressionRate:rdot" --start 0.0 0.0 -0.0127 --end .1 0.0 0.0127 --delta 0.0005 0.0 0.0005 --flatten_coord=1
+    # surface info for slab boundary_monitor (slice down z = 0)
+    python /projects/academic/chrest/mtmcgurn/post-processing/chrest/ablateData.py --file="slab boundary_monitor/slab boundary_monitor*.hdf5" --field "slab boundary_monitor_conduction:qcond" "slab boundary_monitor_radiation:qrad" "slab boundary_monitor_regressionRate:rdot" --max_distance=0.0003 --start 0.0 0.0 0.0 --end .1 0.0254 0.0 --delta 0.0005 0.0005 0.0
    ```
