@@ -20,13 +20,17 @@ This guide will explain how to convert the ABLATE output files to the CHREST for
       -h, --help            show this help message and exit
       --file FILE           The path to the ablate hdf5 file(s) containing the ablate data. A wild card can be used to supply more than one file.
       --start START [START ...]
-                            Optional starting point for chrest data. Default is [0., 0.0, -0.0127]
+                        Optional starting point for chrest data. Default is [0., 0.0, -0.0127]
       --end END [END ...]   Optional ending point for chrest data. Default is [0.1, 0.0254, 0.0127]
       --delta DELTA [DELTA ...]
-                            Optional grid spacingfor chrest data. Default is [0.0001, 0.0001, 0.0001]
+                        Optional grid spacing for chrest data. Default is [0.0005, 0.0005, 0.0005]
       --fields FIELDS [FIELDS ...]
-                            The list of fields to map from ablate to chrest in format --field aux_temperature:temperature aux_velocity:vel
-    ```
+                        The list of fields to map from ablate to chrest in format --field aux_temperature:temperature aux_velocity:vel
+      --print_fields        If true, prints the fields available to convert
+  
+      --max_distance MAX_DISTANCE
+                        The max distance to search for a point in ablate
+   ```
 
 4. Generate the CHREST files from the ABLATE hdf5 files.  You must specify the file(s) and fields.
    ```bash
