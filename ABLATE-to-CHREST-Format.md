@@ -6,7 +6,8 @@ This guide will explain how to convert the ABLATE output files to the CHREST for
    ```
 
 2. Setup your python environment as needed.
- - On UB CCR this is ```module load python/py38-anaconda-2021.05```
+ - UB CCR:```module load python/py38-anaconda-2021.05```
+ - LLNL Quartz: ```module load python/3.8.2```
 
 **The following paths are just examples. Update with paths on your system.**
 
