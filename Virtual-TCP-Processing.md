@@ -3,4 +3,4 @@ Use of TCP post processing requires access to a CHREST formatted set of boundary
 Currently, these files can be found in the [PMMA CHREST Teams folder](https://ubuffalo.sharepoint.com/:f:/r/teams/MAECHREST/Shared%20Documents/General/DesJardin/slab_burner/2023/PMMA/vtcp_test_case?csf=1&web=1&e=fImvbt) which contains test tcp files.
 
 Some example options to run with vtcpData.py which should work on the above files:
-`--base_path /home/owen/tcpTestCase --file boundaryFacesFront_radiationFluxMonitor..chrest/boundaryFacesFront_radiationFluxMonitor..chrest.*.hdf5 --fields red green blue --exposure_time 0.0004 --name thing --dns domain..chrest/domain..chrest.*.hdf5 --tcp_axis x `
+`--base_path /path/to/wherever/you/downloaded/the/files --file boundaryFacesFront_radiationFluxMonitor..chrest/boundaryFacesFront_radiationFluxMonitor..chrest.*.hdf5 --fields red green blue --exposure_time 0.0004 --name thing --dns domain..chrest/domain..chrest.*.hdf5 --tcp_axis x `
