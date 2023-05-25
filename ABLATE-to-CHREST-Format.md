@@ -31,6 +31,8 @@ This guide will explain how to convert the ABLATE output files to the CHREST for
   
       --max_distance MAX_DISTANCE
                         The max distance to search for a point in ablate
+      --batchsize BATCHSIZE
+                        The number of files to be loaded in at once
    ```
 4. Export the path to the post processing repo
  - UB CCR: ```export POST_PROCESSING=/projects/academic/chrest/mtmcgurn/post-processing/```
