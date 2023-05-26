@@ -6,5 +6,4 @@ Any of the Chrest file formats can be visualized using Visit or Paraview. An xdm
     python matlabToXdmfGenerator.py --file=/Users/mcgurn/scratch/results/temp/temperature*.h5
     ```
 
-2. Open the XDMF files
-  Open the XDMF files using Visit or ParaView.
+2. Open the XDMF files using Visit or ParaView.
