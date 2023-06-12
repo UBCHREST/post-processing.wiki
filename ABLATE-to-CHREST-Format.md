@@ -50,5 +50,5 @@ This guide will explain how to convert the ABLATE output files to the CHREST for
     python3 $POST_PROCESSING/chrest/ablateData.py --file "flowField_mixtureFraction/flowField_mixtureFraction*.hdf5" --field monitor_zMix:zMix monitor_Yi:Yi:H2O,CO,CO2,OH,O2,MMETHAC_C5H8O2,CH3,C2H2
 
     # surface info for slab boundary_monitor (slice down z = 0)
-    python3 $POST_PROCESSING/chrest/ablateData.py --file="slab boundary_monitor/slab boundary_monitor*.hdf5" --field "slab boundary_monitor_conduction:qcond" "slab boundary_monitor_radiation:qrad" "slab boundary_monitor_regressionRate:rdot" --max_distance=0.0003 --start 0.0 0.0 0.0 --end .1 0.0254 0.0 --delta 0.0005 0.0005 0.0
+    python3 $POST_PROCESSING/chrest/ablateData.py --file="slab boundary_monitor/slab boundary_monitor*.hdf5" --field "slab boundary_monitor_conduction:qcond" "slab boundary_monitor_radiation:qrad" "slab boundary_monitor_regressionRate:rdot" --max_distance=0.0003 --start 0.0 0.0 0.0 --end .1 0.0254 0.0 --delta 0.0005 0.0005 0.0005
    ```
